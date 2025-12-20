@@ -19,8 +19,8 @@
     Проверка: Повдение симуляции соответствует ожидаемому
 
     Доказательства:
-    
-        ![Image alt](https://github.com/matveykayurin17/laba5/blob/main/Снимок%20экрана%202025-12-20%20в%2010.10.11.png)
+
+![Image alt](https://github.com/matveykayurin17/laba5/blob/main/Снимок%20экрана%202025-12-20%20в%2010.10.11.png)
 
     
 
